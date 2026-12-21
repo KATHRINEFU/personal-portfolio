@@ -298,6 +298,7 @@ section{padding:72px 0 40px;position:relative;z-index:2;margin-bottom:56px}
 .say{text-align:center;padding-bottom:30px}
 .say h2{font:400 clamp(36px,6vw,64px)/1.05 var(--display);text-wrap:balance;margin-bottom:26px}
 .say h2 em{font-style:normal;color:var(--rose)}
+.way.coffee{grid-column:1/-1}.way.coffee p{margin-bottom:12px;max-width:640px}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;max-width:900px;margin:0 auto 40px;text-align:left}
 .way{background:var(--c);border:3px solid var(--ink);border-radius:22px;box-shadow:5px 5px 0 var(--ink);padding:16px 20px 18px;transform:rotate(var(--rot,0deg))}
 .way h3{font:700 26px/1 var(--hand);margin-bottom:6px}
@@ -312,6 +313,7 @@ section{padding:72px 0 40px;position:relative;z-index:2;margin-bottom:56px}
 <section id="contact" class="wrap say">
   <h2>Nice to meet you! <em>Let's connect</em></h2>
   <div class="ways">
+    <div class="way coffee" style="--c:var(--pink);--rot:.8deg"><h3>Coffee chat?</h3><p>Happy to chat about testing and evaluating AI agents, software engineering life, or the little apps I build. Online, or in person if you are in San Francisco.</p><a class="btn" href="mailto:yuehaofu207@gmail.com?subject=Coffee%20chat%20with%20Kate">Ask for a coffee chat</a></div>
     <div class="way" style="--c:var(--mint);--rot:-1.5deg"><h3>Find me at</h3><p>San Francisco, CA</p></div>
     <div class="way" style="--c:var(--butter);--rot:1deg"><h3>Email me</h3><p id="mail">yuehaofu207@gmail.com</p><button class="btn alt" type="button" id="copy">Copy email</button></div>
     <div class="way" style="--c:var(--sky);--rot:-1deg"><h3>Elsewhere</h3><p><a href="https://www.linkedin.com/in/yuehao-kate-fu-87b5bb1b2/">LinkedIn</a> &middot; <a href="https://github.com/KATHRINEFU">GitHub</a> &middot; <a href="https://www.instagram.com/fuyuehaokate/">Instagram</a></p></div>
@@ -583,7 +585,7 @@ const deco=[
  ["plane","exp",93,70,92,6,1],["books","exp",3,260,88,-8,0],["spark","exp",86,500,42,10,0],
  ["cupcake","edu",93,40,84,8,1],["star","edu",4,60,64,-12,0],
  ["shoe","life",94,60,100,-8,1],["camera","life",3,420,86,-6,0],["cloud","life",92,760,92,6,0],["spark","life",50,10,40,6,0],
- ["heart","contact",14,120,80,-10,1],["star","contact",86,90,80,12,1],["cat","contact",14,470,92,-4,0]
+ ["heart","contact",92,470,80,-10,1],["star","contact",86,90,80,12,1],["cat","contact",14,470,92,-4,0]
 ];
 deco.forEach(([t,a,x,y,w,r,m],i)=>{
   const el=mkSticker(t,w,r,.4+i*.05);el.dataset.a=a;el.dataset.x=x;el.dataset.y=y;el.dataset.w=w;
